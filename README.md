@@ -111,5 +111,5 @@ terraform destroy
 
 ## Author
 
-**Ash Clements**, Sr. Professional Services Consultant, SASE, Palo Alto Networks
+**Ash Clements**, Sr. Professional Services Consultant, Palo Alto Networks
 [github.com/BadAsh99](https://github.com/BadAsh99)
