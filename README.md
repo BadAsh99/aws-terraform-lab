@@ -9,7 +9,7 @@
 
 ## Overview
 
-A foundational AWS infrastructure lab built with Terraform. Deploys a complete VPC networking stack with a public subnet, Internet Gateway, and EC2 instance — demonstrating core AWS IaC patterns and provider configuration. Uses dynamic AMI lookup to always resolve the latest Ubuntu 22.04 image at plan time.
+A foundational AWS infrastructure lab built with Terraform. Deploys a complete VPC networking stack with a public subnet, Internet Gateway, and EC2 instance, demonstrating core AWS IaC patterns and provider configuration. Uses dynamic AMI lookup to always resolve the latest Ubuntu 22.04 image at plan time.
 
 ---
 
@@ -37,7 +37,7 @@ AWS Account
 - Internet Gateway and public route table
 - Security group with SSH access (lab configuration)
 - EC2 instance on t2.micro (free-tier eligible)
-- Dynamic AMI data source — always resolves latest Ubuntu 22.04 HVM image
+- Dynamic AMI data source: always resolves latest Ubuntu 22.04 HVM image
 - SSH key-pair authentication
 - Output: instance public IP for immediate access
 
@@ -88,7 +88,7 @@ ssh -i ~/.ssh/your-key.pem ubuntu@$(terraform output -raw instance_public_ip)
 |----------|-------------|---------|
 | `aws_region` | AWS region | `us-east-1` |
 | `vpc_cidr` | VPC CIDR block | `10.0.0.0/16` |
-| `key_name` | EC2 key pair name | — |
+| `key_name` | EC2 key pair name | none |
 
 ---
 
@@ -111,5 +111,5 @@ terraform destroy
 
 ## Author
 
-**Ash Clements** — Sr. Principal Security Consultant | Infrastructure Automation
+**Ash Clements**, Sr. Professional Services Consultant, SASE, Palo Alto Networks
 [github.com/BadAsh99](https://github.com/BadAsh99)
